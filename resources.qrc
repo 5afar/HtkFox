@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/tray_icon.png</file>
+        <file>resources/logo.jpg</file>
+    </qresource>
+</RCC>
